@@ -1,1 +1,6 @@
-
+{
+  "version_code": 1,
+  "version_name": "0.1.0-mvp",
+  "download_url": "https://github.com/Sabouray/PrintBridge/releases",
+  "notes": "Initial MVP release"
+}
